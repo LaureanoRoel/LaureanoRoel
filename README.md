@@ -6,7 +6,7 @@
 </p>
 
 <pre>
- /\_/\                         laureano@github
+ /\_/\                         laureano roel
 ( o.o )                        ----------------
  > ^ <                         role: Software Engineer
                                track: Full Stack
